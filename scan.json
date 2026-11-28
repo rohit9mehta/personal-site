@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T08:08:32.243Z",
+ "updatedAt": "2026-11-28T20:22:38.750Z",
  "listings": [
   {
    "id": "5196324",
@@ -17601,8 +17601,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-21T19:32:33.349Z",
-    "since": "2021-11-21",
+    "checkedAt": "2026-11-28T20:22:38.750Z",
+    "since": "2021-11-28",
     "records": [
      {
       "source": "hpd-violation",
@@ -17703,8 +17703,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-21T19:32:33.349Z",
-    "since": "2021-11-21",
+    "checkedAt": "2026-11-28T20:22:38.750Z",
+    "since": "2021-11-28",
     "records": [
      {
       "source": "hpd-violation",
@@ -19404,8 +19404,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-21T19:32:33.349Z",
-    "since": "2021-11-21",
+    "checkedAt": "2026-11-28T20:22:38.750Z",
+    "since": "2021-11-28",
     "records": [
      {
       "source": "hpd-violation",
@@ -19437,9 +19437,17 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-21T19:32:33.349Z",
-    "since": "2021-11-21",
+    "checkedAt": "2026-11-28T20:22:38.750Z",
+    "since": "2021-11-28",
     "records": [
+     {
+      "source": "rat-inspection",
+      "date": "2026-11-13",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "Health Department inspector found rat activity on the property"
+     },
      {
       "source": "rat-inspection",
       "date": "2026-10-16",
@@ -19487,8 +19495,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-21T19:32:33.349Z",
-    "since": "2021-11-21",
+    "checkedAt": "2026-11-28T20:22:38.750Z",
+    "since": "2021-11-28",
     "records": [
      {
       "source": "311",
@@ -19519,8 +19527,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-21T19:32:33.349Z",
-    "since": "2021-11-21",
+    "checkedAt": "2026-11-28T20:22:38.750Z",
+    "since": "2021-11-28",
     "records": [
      {
       "source": "hpd-complaint",
@@ -27295,8 +27303,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-27T08:50:01.556Z",
-    "since": "2021-11-27",
+    "checkedAt": "2026-11-28T20:22:38.750Z",
+    "since": "2021-11-28",
     "records": [
      {
       "source": "hpd-complaint",
@@ -27307,11 +27315,19 @@
       "text": "Roaches",
       "apartment": "3FE",
       "status": "Closed"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2023-03-15",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
      }
     ],
-    "errors": {
-     "hpd-violation": "fetch failed"
-    }
+    "errors": {},
+    "hpdBuildingId": "14602"
    }
   },
   "321 e 48 st": {
