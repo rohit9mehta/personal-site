@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T07:44:42.377Z",
+ "updatedAt": "2026-11-29T20:43:12.236Z",
  "listings": [
   {
    "id": "5196324",
@@ -17661,8 +17661,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T19:52:15.856Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T20:43:12.236Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "hpd-violation",
@@ -19252,8 +19252,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T19:52:15.856Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T20:43:12.236Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "hpd-complaint",
