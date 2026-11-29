@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T20:22:38.750Z",
+ "updatedAt": "2026-11-29T07:44:42.377Z",
  "listings": [
   {
    "id": "5196324",
@@ -17126,8 +17126,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "bedbugs",
@@ -17289,8 +17289,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "311",
@@ -17998,8 +17998,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "hpd-violation",
@@ -18630,8 +18630,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "rat-inspection",
@@ -18704,8 +18704,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "hpd-violation",
@@ -18763,8 +18763,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "rat-inspection",
@@ -19141,8 +19141,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "rat-inspection",
@@ -19199,8 +19199,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "311",
@@ -19209,7 +19209,7 @@
        "rodents"
       ],
       "text": "311: Rat Sighting",
-      "status": "In Progress"
+      "status": "Closed"
      }
     ],
     "errors": {}
@@ -19231,8 +19231,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [],
     "errors": {}
    }
@@ -19766,8 +19766,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "bedbugs",
@@ -19861,8 +19861,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "rat-inspection",
@@ -19892,8 +19892,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "hpd-complaint",
@@ -19925,8 +19925,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-22T07:08:35.765Z",
-    "since": "2021-11-22",
+    "checkedAt": "2026-11-29T07:44:42.377Z",
+    "since": "2021-11-29",
     "records": [
      {
       "source": "hpd-complaint",
