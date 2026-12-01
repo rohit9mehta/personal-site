@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T08:45:36.526Z",
+ "updatedAt": "2026-12-01T02:44:27.137Z",
  "listings": [
   {
    "id": "5196324",
@@ -20056,8 +20056,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-complaint",
@@ -20118,8 +20118,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "bedbugs",
@@ -20307,8 +20307,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-violation",
@@ -20664,8 +20664,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-violation",
@@ -20735,8 +20735,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-violation",
@@ -21089,8 +21089,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-violation",
@@ -21295,8 +21295,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [],
     "errors": {}
    }
@@ -21317,8 +21317,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-violation",
@@ -21386,8 +21386,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-complaint",
@@ -21569,8 +21569,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "rat-inspection",
@@ -21617,8 +21617,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-violation",
@@ -21668,8 +21668,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-violation",
@@ -21729,8 +21729,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "hpd-violation",
@@ -21766,8 +21766,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T00:06:42.199Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-01T02:44:27.137Z",
+    "since": "2021-12-01",
     "records": [
      {
       "source": "rat-inspection",
