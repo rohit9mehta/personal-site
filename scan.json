@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T02:44:27.137Z",
+ "updatedAt": "2026-12-02T03:10:06.682Z",
  "listings": [
   {
    "id": "5196324",
@@ -17216,8 +17216,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [],
     "errors": {}
    }
@@ -20216,8 +20216,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T22:38:21.025Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-violation",
@@ -20273,16 +20273,6 @@
        "roaches"
       ],
       "text": "Hmc adm code: § 27-2017.4 abate the infestation consisting of roaches in the entire apartment",
-      "apartment": "4D",
-      "status": "Closed"
-     },
-     {
-      "source": "hpd-complaint",
-      "date": "2021-11-29",
-      "kinds": [
-       "roaches"
-      ],
-      "text": "Roaches",
       "apartment": "4D",
       "status": "Closed"
      }
@@ -20508,8 +20498,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-complaint",
@@ -20539,19 +20529,11 @@
       ],
       "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
       "status": "Closed"
-     },
-     {
-      "source": "hpd-complaint",
-      "date": "2021-11-27",
-      "kinds": [
-       "roaches"
-      ],
-      "text": "Roaches",
-      "apartment": "5B",
-      "status": "Closed"
      }
     ],
-    "errors": {},
+    "errors": {
+     "rat-inspection": "The operation was aborted due to timeout"
+    },
     "hpdBuildingId": "14414"
    }
   },
@@ -20571,8 +20553,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-violation",
@@ -20640,12 +20622,48 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-30T08:45:36.526Z",
-    "since": "2021-11-30",
-    "records": [],
-    "errors": {
-     "hpd-violation": "fetch failed"
-    }
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
+    "records": [
+     {
+      "source": "hpd-violation",
+      "date": "2025-06-04",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2024-04-01",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2023-03-15",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2022-02-16",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
+     }
+    ],
+    "errors": {},
+    "hpdBuildingId": "30361"
    }
   },
   "200 e 26 st": {
@@ -20777,8 +20795,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-complaint",
@@ -20819,7 +20837,9 @@
       "status": "Closed"
      }
     ],
-    "errors": {},
+    "errors": {
+     "rat-inspection": "fetch failed"
+    },
     "hpdBuildingId": "30379"
    }
   },
@@ -20839,8 +20859,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-complaint",
@@ -21040,8 +21060,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "311",
@@ -21201,8 +21221,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T22:38:21.025Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [],
     "errors": {}
    }
@@ -22065,8 +22085,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-complaint",
@@ -22420,8 +22440,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-violation",
@@ -22602,8 +22622,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-complaint",
@@ -22654,8 +22674,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-violation",
@@ -22839,8 +22859,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-violation",
@@ -22918,8 +22938,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-violation",
@@ -22992,8 +23012,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-violation",
@@ -23033,8 +23053,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [],
     "errors": {}
    }
@@ -23055,8 +23075,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-violation",
@@ -23162,8 +23182,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "hpd-complaint",
@@ -23262,8 +23282,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "rat-inspection",
@@ -23303,8 +23323,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T10:08:32.139Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "rat-inspection",
@@ -23352,8 +23372,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T22:38:21.025Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [],
     "errors": {}
    }
@@ -23374,8 +23394,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T22:38:21.025Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "rat-inspection",
@@ -23491,8 +23511,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-24T22:38:21.025Z",
-    "since": "2021-11-24",
+    "checkedAt": "2026-12-02T03:10:06.682Z",
+    "since": "2021-12-02",
     "records": [
      {
       "source": "311",
