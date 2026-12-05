@@ -3,7 +3,7 @@ import '@fontsource/instrument-serif/400.css';
 import '@fontsource-variable/jetbrains-mono';
 import '../shared/base.css';
 import './home.css';
-import { setupBrew } from './brew.ts';
+import { setupBrew } from '../shared/brew.ts';
 import { startClocks } from './clocks.ts';
 import { setupName } from './name.ts';
 

@@ -1,24 +1,27 @@
-// Milk (the light theme) or espresso (the dark one). Follows the system
-// setting until the switch is used; the choice is remembered in this browser
-// only. The new one pours in from the switch, where view transitions exist.
+// Milk (the light theme) or espresso (the dark one), on every page that has
+// the switch. Follows the system setting until the switch is used; the choice
+// is remembered in this browser only, so it carries from page to page. The new
+// one pours in from the switch, where view transitions exist.
 
 export type Brew = 'milk' | 'espresso';
 
 const PAPER: Record<Brew, string> = { milk: '#f6f5f1', espresso: '#0e0d0c' };
 const dark = matchMedia('(prefers-color-scheme: dark)');
 
-function current(): Brew {
+/** The theme in effect: the switch's choice, else the system setting. */
+export function currentBrew(): Brew {
   const chosen = document.documentElement.dataset.brew;
   if (chosen === 'milk' || chosen === 'espresso') return chosen;
   return dark.matches ? 'espresso' : 'milk';
 }
 
 function label(button: HTMLButtonElement) {
-  const brew = current();
+  const brew = currentBrew();
   button.dataset.brew = brew;
   button.setAttribute(
     'aria-label',
-    brew === 'milk' ? 'Switch to espresso (dark theme)' : 'Switch to milk (light theme)',
+    // Starts with the words on the switch, so voice control users can say what they see.
+    brew === 'milk' ? 'milk espresso: switch to espresso (dark theme)' : 'milk espresso: switch to milk (light theme)',
   );
 }
 
@@ -34,13 +37,15 @@ function apply(brew: Brew) {
   }
 }
 
-export function setupBrew(button: HTMLButtonElement): void {
-  label(button);
-  dark.addEventListener('change', () => label(button));
-  if (document.documentElement.dataset.brew) apply(current());
+/** Wires up the switch; returns a function that unwires it. */
+export function setupBrew(button: HTMLButtonElement): () => void {
+  const relabel = () => label(button);
+  relabel();
+  dark.addEventListener('change', relabel);
+  if (document.documentElement.dataset.brew) apply(currentBrew());
 
-  button.addEventListener('click', () => {
-    const next: Brew = current() === 'milk' ? 'espresso' : 'milk';
+  const onClick = () => {
+    const next: Brew = currentBrew() === 'milk' ? 'espresso' : 'milk';
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (still || !document.startViewTransition) {
       apply(next);
@@ -61,5 +66,10 @@ export function setupBrew(button: HTMLButtonElement): void {
         { duration: 750, easing: 'cubic-bezier(0.6, 0, 0.2, 1)', pseudoElement: '::view-transition-new(root)' },
       );
     });
-  });
+  };
+  button.addEventListener('click', onClick);
+  return () => {
+    button.removeEventListener('click', onClick);
+    dark.removeEventListener('change', relabel);
+  };
 }

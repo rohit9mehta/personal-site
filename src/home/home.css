@@ -2,52 +2,14 @@
  * The homepage: the name, set big, then a short intro, the projects and links.
  * Two themes: milk (light) and espresso (dark). Instrument Sans for the name
  * and text, Instrument Serif for the intro, JetBrains Mono for labels and
- * numbers.
+ * numbers. The palette and type live in src/shared/brew.css, imported here
+ * (not from main.ts) so it always comes before this file's rules.
  */
 
+@import '../shared/brew.css';
+
 :root {
-  --k-paper: #f6f5f1;
-  --k-ink: #121110;
-  --k-ink-2: #4a4744;
-  --k-ink-3: #6e6a65;
-  --k-rule: rgb(18 17 16 / 0.14);
-  --k-accent: #e8431c;
-  --k-accent-ink: #c4300e;
-  --k-on-accent: #ffffff;
-  color-scheme: light;
-
-  --sans: 'Instrument Sans Variable', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
-  --serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
-  --mono: 'JetBrains Mono Variable', ui-monospace, 'SF Mono', Menlo, monospace;
   --gutter: clamp(16px, 3.4vw, 48px);
-  /* The name's weight at rest (name.ts reads it); letters near the cursor go up to 700. */
-  --rest: 480;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-brew='milk']) {
-    --k-paper: #0e0d0c;
-    --k-ink: #f2f0ec;
-    --k-ink-2: #bdb8b0;
-    --k-ink-3: #8f8a82;
-    --k-rule: rgb(242 240 236 / 0.14);
-    --k-accent: #ff5a2e;
-    --k-accent-ink: #ff7a52;
-    --k-on-accent: #0e0d0c;
-    color-scheme: dark;
-  }
-}
-
-:root[data-brew='espresso'] {
-  --k-paper: #0e0d0c;
-  --k-ink: #f2f0ec;
-  --k-ink-2: #bdb8b0;
-  --k-ink-3: #8f8a82;
-  --k-rule: rgb(242 240 236 / 0.14);
-  --k-accent: #ff5a2e;
-  --k-accent-ink: #ff7a52;
-  --k-on-accent: #0e0d0c;
-  color-scheme: dark;
 }
 
 /* --- Page ------------------------------------------------------------------ */
@@ -109,24 +71,9 @@
   border-bottom-color: var(--k-rule);
 }
 
-/* The name and the mark are the same type, so one can turn into the other. */
-.name,
-.mark {
-  font-stretch: 75%;
-  font-weight: var(--rest);
-  line-height: 0.8;
-  letter-spacing: -0.045em;
-  white-space: nowrap;
-}
-
 .mark {
   font-size: 26px;
   text-decoration: none;
-}
-
-.mark__dot,
-.name__dot {
-  color: var(--k-accent);
 }
 
 /* Until the name has shrunk into it (name.ts). Without JS, or with reduced motion, it's always there. */
@@ -139,58 +86,8 @@
   visibility: visible;
 }
 
-/* The theme switch: milk | espresso, with a sliding knob. */
-.brew {
-  position: relative;
-  display: inline-grid;
-  grid-template-columns: 1fr 1fr;
-  padding: 3px;
-  border: 1px solid var(--k-ink);
-  border-radius: 999px;
-  background: transparent;
-  cursor: pointer;
-  font-family: var(--mono);
-  font-size: 12px;
-  line-height: 1;
-}
-
-.brew::before {
-  content: '';
-  position: absolute;
-  top: 3px;
-  bottom: 3px;
-  left: 3px;
-  width: calc(50% - 3px);
-  border-radius: 999px;
-  background: var(--k-ink);
-  transition: transform 0.55s var(--ease);
-}
-
-.brew[data-brew='espresso']::before {
-  transform: translateX(100%);
-}
-
-.brew__opt {
-  position: relative;
-  padding: 6px 11px;
-  text-align: center;
-  transition: color 0.35s var(--ease);
-}
-
-.brew[data-brew='milk'] .brew__opt--milk,
-.brew[data-brew='espresso'] .brew__opt--espresso {
-  color: var(--k-paper);
-}
-
-html:not(.js) .brew,
 html:not(.js) .clocks {
   display: none;
-}
-
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation: none;
-  mix-blend-mode: normal;
 }
 
 /* --- Hero: the name ----------------------------------------------------------- */
