@@ -289,7 +289,20 @@
   "aromati--new-york-ny": {
     "name": "Aromati",
     "city": "New York, NY",
-    "address": "103 East 34th Street"
+    "address": "103 East 34th Street",
+    "lat": 40.7470102,
+    "lng": -73.9807532,
+    "precision": "exact",
+    "street": "103 East 34th Street",
+    "postcode": "10016",
+    "neighborhood": "Murray Hill",
+    "locality": "New York",
+    "region": "New York",
+    "country": "United States",
+    "countryCode": "us",
+    "osm": "node/9807086556",
+    "source": "nominatim",
+    "checked": "2026-12-05"
   },
   "arvaci-coffee--new-york-ny": {
     "name": "Arvaci Coffee",
