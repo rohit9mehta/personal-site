@@ -1,6 +1,7 @@
-import '@fontsource-variable/inter/opsz.css';
-import '@fontsource-variable/newsreader/opsz.css';
-import '@fontsource-variable/newsreader/opsz-italic.css';
+import '@fontsource-variable/instrument-sans/wdth.css';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/instrument-serif/400-italic.css';
+import '@fontsource-variable/jetbrains-mono';
 import '../shared/base.css';
 import './coffee.css';
 import { StrictMode } from 'react';

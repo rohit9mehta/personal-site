@@ -156,9 +156,15 @@ export function ShopDetail({ shop, total, tiedWith, onClose }: Props) {
       <div className="detail__actions">
         <a className="button button--primary" href={google} target="_blank" rel="noreferrer">
           Google Maps
+          <span className="button__out" aria-hidden="true">
+            ↗
+          </span>
         </a>
         <a className="button" href={apple} target="_blank" rel="noreferrer">
           Apple Maps
+          <span className="button__out" aria-hidden="true">
+            ↗
+          </span>
         </a>
         <button type="button" className="button button--quiet" onClick={share}>
           {shared ? 'Link copied' : 'Share'}

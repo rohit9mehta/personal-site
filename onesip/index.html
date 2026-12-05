@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#171310" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0d0c" media="(prefers-color-scheme: dark)" />
     <title>One Sip — Coffee ratings by Rohit Mehta</title>
     <meta name="description" content="A map of every coffee shop Rohit Mehta has rated, out of ten." />
     <meta property="og:title" content="One Sip — Coffee ratings by Rohit Mehta" />
@@ -16,6 +16,14 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      // Milk (light) or espresso (dark), as chosen on any page of the site; otherwise the system setting.
+      try {
+        var brew = localStorage.getItem('brew');
+        if (brew === 'milk' || brew === 'espresso') document.documentElement.dataset.brew = brew;
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    </script>
   </head>
   <body>
     <div id="root"></div>

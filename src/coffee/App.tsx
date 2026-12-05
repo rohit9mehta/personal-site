@@ -3,9 +3,10 @@ import type { Dataset } from '../../lib/dataset.ts';
 import { Histogram } from './components/Histogram.tsx';
 import { Masthead } from './components/Masthead.tsx';
 import { SearchBox } from './components/SearchBox.tsx';
+import { SiteHeader } from './components/SiteHeader.tsx';
 import { ShopDetail } from './components/ShopDetail.tsx';
 import { ShopList } from './components/ShopList.tsx';
-import { useDebounced, useMediaQuery } from './hooks.ts';
+import { useBrew, useDebounced, useMediaQuery } from './hooks.ts';
 import {
   SORT_LABELS,
   computeStats,
@@ -63,7 +64,7 @@ export function App({ dataset }: { dataset: Dataset }) {
   const [view, setView] = useState<View>(initial.view);
   const [area, setArea] = useState<{ key: string; bounds: Bounds } | null>(null);
   const isDesktop = useMediaQuery('(min-width: 900px)');
-  const theme = useMediaQuery('(prefers-color-scheme: dark)') ? 'dark' : 'light';
+  const theme = useBrew() === 'espresso' ? 'dark' : 'light';
   const searchRef = useRef<HTMLInputElement>(null);
   const [topbarRef, topbarHeight] = useHeight<HTMLDivElement>();
   const [sheetRef, sheetHeight] = useHeight<HTMLDivElement>();
@@ -157,113 +158,116 @@ export function App({ dataset }: { dataset: Dataset }) {
       data-detail={selected ? 'open' : 'closed'}
       style={isDesktop ? undefined : ({ '--map-top': `${padding.top}px`, '--map-bottom': '72px' } as CSSProperties)}
     >
-      <aside className="panel" aria-label="Coffee shops">
-        <div className="topbar" ref={topbarRef}>
-          <Masthead stats={stats} />
-          <div className="controls">
-            <SearchBox ref={searchRef} value={query} onChange={setQuery} />
-            <div className="toolbar">
-              <p className="toolbar__count" aria-live="polite">
-                <strong>{listed.length}</strong> {listed.length === 1 ? 'café' : 'cafés'}
-                {activeArea ? ' in this map area' : filtered.length < all.length ? ' match' : ''}
-              </p>
-              <div className="toolbar__actions">
-                {activeArea && (
-                  <button type="button" className="chip" onClick={() => setArea(null)}>
-                    Show all
-                  </button>
-                )}
-                {minScore !== null && (
-                  <button
-                    type="button"
-                    className="chip"
-                    onClick={() => setMinScore(null)}
-                    aria-label={`Remove ${formatScore(minScore)}+ filter`}
-                  >
-                    {formatScore(minScore)}+ <span aria-hidden="true">×</span>
-                  </button>
-                )}
-                <label className="sort">
-                  <span className="visually-hidden">Sort by</span>
-                  <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
-                    {sortKeys.map((key) => (
-                      <option key={key} value={key}>
-                        {SORT_LABELS[key]}
-                      </option>
-                    ))}
-                  </select>
-                </label>
+      <SiteHeader />
+      <div className="body">
+        <aside className="panel" aria-label="Coffee shops">
+          <div className="topbar" ref={topbarRef}>
+            <Masthead stats={stats} />
+            <div className="controls">
+              <SearchBox ref={searchRef} value={query} onChange={setQuery} />
+              <div className="toolbar">
+                <p className="toolbar__count" aria-live="polite">
+                  <strong>{listed.length}</strong> {listed.length === 1 ? 'café' : 'cafés'}
+                  {activeArea ? ' in this map area' : filtered.length < all.length ? ' match' : ''}
+                </p>
+                <div className="toolbar__actions">
+                  {activeArea && (
+                    <button type="button" className="chip" onClick={() => setArea(null)}>
+                      Show all
+                    </button>
+                  )}
+                  {minScore !== null && (
+                    <button
+                      type="button"
+                      className="chip"
+                      onClick={() => setMinScore(null)}
+                      aria-label={`Remove ${formatScore(minScore)}+ filter`}
+                    >
+                      {formatScore(minScore)}+ <span aria-hidden="true">×</span>
+                    </button>
+                  )}
+                  <label className="sort">
+                    <span className="visually-hidden">Sort by</span>
+                    <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
+                      {sortKeys.map((key) => (
+                        <option key={key} value={key}>
+                          {SORT_LABELS[key]}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <Histogram shops={all} minScore={minScore} onMinScore={setMinScore} />
+          <Histogram shops={all} minScore={minScore} onMinScore={setMinScore} />
 
-        {listed.length ? (
-          <ShopList
-            shops={listed}
-            groupByCity={sort === 'city'}
-            selectedId={selectedId}
-            hoveredId={hoveredId}
-            onSelect={select}
-            onHover={setHoveredId}
-          />
-        ) : (
-          <div className="empty">
+          {listed.length ? (
+            <ShopList
+              shops={listed}
+              groupByCity={sort === 'city'}
+              selectedId={selectedId}
+              hoveredId={hoveredId}
+              onSelect={select}
+              onHover={setHoveredId}
+            />
+          ) : (
+            <div className="empty">
+              <p>
+                {all.length === 0
+                  ? 'No ratings yet.'
+                  : activeArea
+                    ? 'Nothing rated in this part of the map.'
+                    : `No cafés match${query ? ` “${query.trim()}”` : ''}${minScore !== null ? ` at ${formatScore(minScore)} or higher` : ''}.`}
+              </p>
+              {all.length > 0 && (
+                <button type="button" className="button" onClick={activeArea ? () => setArea(null) : resetFilters}>
+                  {activeArea ? 'Show all' : 'Clear filters'}
+                </button>
+              )}
+            </div>
+          )}
+
+          <footer className="colophon">
+            <p>Scores are out of ten and entirely personal. Updated {UPDATED.format(new Date(dataset.updated))}.</p>
             <p>
-              {all.length === 0
-                ? 'No ratings yet.'
-                : activeArea
-                  ? 'Nothing rated in this part of the map.'
-                  : `No cafés match${query ? ` “${query.trim()}”` : ''}${minScore !== null ? ` at ${formatScore(minScore)} or higher` : ''}.`}
+              Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, tiles by{' '}
+              <a href="https://openfreemap.org">OpenFreeMap</a>.
             </p>
-            {all.length > 0 && (
-              <button type="button" className="button" onClick={activeArea ? () => setArea(null) : resetFilters}>
-                {activeArea ? 'Show all' : 'Clear filters'}
-              </button>
-            )}
-          </div>
-        )}
+          </footer>
+        </aside>
 
-        <footer className="colophon">
-          <p>Scores are out of ten and entirely personal. Updated {UPDATED.format(new Date(dataset.updated))}.</p>
-          <p>
-            Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, tiles by{' '}
-            <a href="https://openfreemap.org">OpenFreeMap</a>.
-          </p>
-        </footer>
-      </aside>
+        <main className="stage">
+          <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}>
+            <MapView
+              shops={filtered}
+              theme={theme}
+              selectedId={selectedId}
+              hoveredId={hoveredId}
+              fitKey={fitKey}
+              padding={padding}
+              onSelect={select}
+              onHover={setHoveredId}
+              onAreaChange={onAreaChange}
+            />
+          </Suspense>
+          {selected && (
+            <div className="sheet" ref={sheetRef}>
+              <ShopDetail key={selected.id} shop={selected} total={all.length} tiedWith={tiedWith} onClose={close} />
+            </div>
+          )}
+        </main>
 
-      <main className="stage">
-        <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}>
-          <MapView
-            shops={filtered}
-            theme={theme}
-            selectedId={selectedId}
-            hoveredId={hoveredId}
-            fitKey={fitKey}
-            padding={padding}
-            onSelect={select}
-            onHover={setHoveredId}
-            onAreaChange={onAreaChange}
-          />
-        </Suspense>
-        {selected && (
-          <div className="sheet" ref={sheetRef}>
-            <ShopDetail key={selected.id} shop={selected} total={all.length} tiedWith={tiedWith} onClose={close} />
-          </div>
-        )}
-      </main>
-
-      <nav className="switch" aria-label="View">
-        <button type="button" aria-pressed={view === 'map'} onClick={() => setView('map')}>
-          Map
-        </button>
-        <button type="button" aria-pressed={view === 'list'} onClick={() => setView('list')}>
-          List <span className="switch__count">{listed.length}</span>
-        </button>
-      </nav>
+        <nav className="switch" aria-label="View">
+          <button type="button" aria-pressed={view === 'map'} onClick={() => setView('map')}>
+            Map
+          </button>
+          <button type="button" aria-pressed={view === 'list'} onClick={() => setView('list')}>
+            List <span className="switch__count">{listed.length}</span>
+          </button>
+        </nav>
+      </div>
     </div>
   );
 }

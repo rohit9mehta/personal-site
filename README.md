@@ -126,8 +126,9 @@ npm run build                            # static site in dist/
   Pins are HTML markers clustered with supercluster (`src/coffee/map/markers.ts`).
 - **Geocoding**: `lib/geocode.ts` — Nominatim, then Photon, checked against the city's location and the café's name.
   Results are cached in `data/places.json`, so each café is looked up once.
-- Scores are colored on a single latte→espresso ramp (`src/coffee/score.ts`), checked for contrast against the map.
-  There's a dark theme too (it follows the phone/computer setting), where the ramp runs dim→crema instead.
+- One Sip uses the homepage's look (`src/shared/brew.css`): the same header, type and paper/ink palette, and the same
+  milk/espresso switch, whose choice carries from page to page. Scores are colored on a single latte→espresso ramp
+  (`src/coffee/score.ts`), checked for contrast against the map; in espresso it runs dim→crema instead.
 
 ### One-time setup
 

@@ -1,4 +1,5 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
+import { currentBrew, type Brew } from '../shared/brew.ts';
 
 export function useMediaQuery(query: string): boolean {
   return useSyncExternalStore(
@@ -9,6 +10,24 @@ export function useMediaQuery(query: string): boolean {
     },
     () => window.matchMedia(query).matches,
     () => false,
+  );
+}
+
+/** The site's theme: the milk/espresso switch's choice, else the system setting. */
+export function useBrew(): Brew {
+  return useSyncExternalStore(
+    (onChange) => {
+      const observer = new MutationObserver(onChange);
+      observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-brew'] });
+      const dark = window.matchMedia('(prefers-color-scheme: dark)');
+      dark.addEventListener('change', onChange);
+      return () => {
+        observer.disconnect();
+        dark.removeEventListener('change', onChange);
+      };
+    },
+    currentBrew,
+    () => 'milk',
   );
 }
 

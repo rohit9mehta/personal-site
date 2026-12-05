@@ -4,10 +4,9 @@ import { formatScore } from '../score.ts';
 export function Masthead({ stats }: { stats: Stats }) {
   return (
     <header className="masthead">
-      <a className="masthead__byline" href={import.meta.env.BASE_URL}>
-        Rohit Mehta
-      </a>
-      <h1 className="wordmark">One Sip</h1>
+      <h1 className="wordmark">
+        One Sip<span className="wordmark__dot">.</span>
+      </h1>
       <p className="masthead__dek">Coffee shops around the world, rated out of ten.</p>
       <dl className="stats">
         <div>

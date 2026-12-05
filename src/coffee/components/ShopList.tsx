@@ -108,13 +108,13 @@ export function ShopList({ shops, groupByCity, selectedId, hoveredId, onSelect, 
     <div className="list list--grouped" onKeyDown={onArrowKeys}>
       {groups.map((group) => (
         <Fragment key={group.key}>
-          <h3 className="group">
+          <h2 className="group">
             <span className="group__city">{group.city}</span>
             <span className="group__meta">
               {group.shops.length} {group.shops.length === 1 ? 'café' : 'cafés'} · median{' '}
               {formatScore(median(group.shops.map((s) => s.score))!)}
             </span>
-          </h3>
+          </h2>
           <ol className="list">
             {group.shops.map((shop) => (
               <Row

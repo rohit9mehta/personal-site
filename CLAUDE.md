@@ -25,13 +25,18 @@ Rohit's personal site plus **One Sip**, a map of coffee shops he has rated out o
 - The sandbox usually can't reach map tiles or geocoders; `node scripts/dev/screenshot.ts` still renders the
   bundled world outline and pins. `COFFEE_DATA=fixtures/sample` swaps in sample data.
 - Data flow: `data/coffee.csv` + `data/places.json` → `lib/dataset.ts` (`buildDataset`) → `virtual:coffee-data`.
+- One Sip wears the homepage's look (`src/shared/brew.css`): the same header (mark, page name, milk/espresso switch),
+  paper/ink/accent, mono labels. Its only color of its own is the latte→espresso score ramp in `src/coffee/coffee.css`
+  (validated against the map's land color in both themes); the map palette is in `src/coffee/map/style.ts`.
 - `scripts/dev/import-sheet.ts` converts rows pasted from the original Google Sheet into `data/coffee.csv`.
 
 ## Homepage
 
-- Plain TypeScript in `src/home` (no React), styles in `src/home/home.css` with its own `--k-*` tokens for both themes
-  (`[data-brew='milk'|'espresso']` plus the system setting). Keep to that palette and the three typefaces (Instrument
-  Sans, Instrument Serif, JetBrains Mono). The look is design/tech; keep copy plain, no taglines or puns.
+- Plain TypeScript in `src/home` (no React), styles in `src/home/home.css`. The site's look is shared with One Sip:
+  `--k-*` tokens for both themes (`[data-brew='milk'|'espresso']` plus the system setting), the three typefaces
+  (Instrument Sans, Instrument Serif, JetBrains Mono), the mark and the milk/espresso switch live in
+  `src/shared/brew.css` and `src/shared/brew.ts`. Keep to that palette and those typefaces. The look is design/tech;
+  keep copy plain, no taglines or puns.
 - It's an index of everything on the site, not a One Sip page: projects are rows in `index.html` (comment `PROJECTS`,
   newest first) and posts would go under `WRITING`. Don't put One Sip data or stats on it.
 - The intro in `index.html` (comment `INTRO`) is Rohit's to write. Don't write it for him; when he sends the text, put it
