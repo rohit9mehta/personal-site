@@ -286,6 +286,11 @@
     "source": "nominatim",
     "checked": "2026-10-21"
   },
+  "aromati--new-york-ny": {
+    "name": "Aromati",
+    "city": "New York, NY",
+    "address": "103 East 34th Street"
+  },
   "arvaci-coffee--new-york-ny": {
     "name": "Arvaci Coffee",
     "city": "New York, NY",
