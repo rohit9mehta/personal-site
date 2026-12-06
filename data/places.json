@@ -322,8 +322,8 @@
     "source": "nominatim",
     "checked": "2026-10-21"
   },
-  "arvaci-coffee-murray-hill--new-york-ny": {
-    "name": "Arvaci Coffee (Murray Hill)",
+  "arvaci-coffee-east--new-york-ny": {
+    "name": "Arvaci Coffee East",
     "city": "New York, NY",
     "address": "152 East 33rd Street, Manhattan, NY 10016",
     "lat": 40.7453074,
