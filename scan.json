@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T20:43:24.311Z",
+ "updatedAt": "2026-12-06T07:52:24.903Z",
  "listings": [
   {
    "id": "5196324",
@@ -17110,8 +17110,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "bedbugs",
@@ -17273,8 +17273,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "311",
@@ -17982,8 +17982,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "hpd-violation",
@@ -18614,8 +18614,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "rat-inspection",
@@ -18688,8 +18688,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "hpd-violation",
@@ -18747,8 +18747,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "rat-inspection",
@@ -19125,8 +19125,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "rat-inspection",
@@ -19183,8 +19183,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "311",
@@ -19215,8 +19215,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [],
     "errors": {}
    }
@@ -19750,8 +19750,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "bedbugs",
@@ -19794,14 +19794,6 @@
       ],
       "text": "311: Signs of Rodents",
       "status": "Closed"
-     },
-     {
-      "source": "bedbugs",
-      "date": "2021-12-01",
-      "kinds": [
-       "bedbugs"
-      ],
-      "text": "Landlord reported bedbugs in 1 of 372 apartments that year"
      }
     ],
     "errors": {}
@@ -19845,8 +19837,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "rat-inspection",
@@ -19876,8 +19868,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "hpd-complaint",
@@ -19909,8 +19901,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-11-29T07:44:42.377Z",
-    "since": "2021-11-29",
+    "checkedAt": "2026-12-06T07:52:24.903Z",
+    "since": "2021-12-06",
     "records": [
      {
       "source": "hpd-complaint",
@@ -19933,62 +19925,12 @@
       "status": "Closed"
      },
      {
-      "source": "rat-inspection",
-      "date": "2025-09-09",
-      "kinds": [
-       "rodents"
-      ],
-      "text": "Health Department inspector found rat activity on the property"
-     },
-     {
-      "source": "rat-inspection",
-      "date": "2025-07-28",
-      "kinds": [
-       "rodents"
-      ],
-      "text": "Health Department inspector found rat activity on the property"
-     },
-     {
-      "source": "311",
-      "date": "2025-07-25",
-      "kinds": [
-       "rodents"
-      ],
-      "text": "311: Rat Sighting",
-      "status": "Closed"
-     },
-     {
-      "source": "rat-inspection",
-      "date": "2025-05-20",
-      "kinds": [
-       "rodents"
-      ],
-      "text": "Health Department inspector found rat activity on the property"
-     },
-     {
-      "source": "rat-inspection",
-      "date": "2025-04-09",
-      "kinds": [
-       "rodents"
-      ],
-      "text": "Health Department inspector found rat activity on the property"
-     },
-     {
       "source": "bedbugs",
       "date": "2024-12-06",
       "kinds": [
        "bedbugs"
       ],
       "text": "Landlord reported bedbugs in 1 of 25 apartments that year"
-     },
-     {
-      "source": "311",
-      "date": "2024-07-01",
-      "kinds": [
-       "rodents"
-      ],
-      "text": "311: Condition Attracting Rodents",
-      "status": "Closed"
      },
      {
       "source": "hpd-complaint",
@@ -20020,7 +19962,10 @@
       "status": "Closed"
      }
     ],
-    "errors": {},
+    "errors": {
+     "311": "HTTP 503 {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
+     "rat-inspection": "HTTP 503 {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
+    },
     "hpdBuildingId": "12709"
    }
   },
