@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T20:44:39.856Z",
+ "updatedAt": "2026-12-07T08:39:05.877Z",
  "listings": [
   {
    "id": "5196324",
@@ -19901,8 +19901,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-06T07:52:24.903Z",
-    "since": "2021-12-06",
+    "checkedAt": "2026-12-07T08:39:05.877Z",
+    "since": "2021-12-07",
     "records": [
      {
       "source": "hpd-complaint",
@@ -19925,12 +19925,62 @@
       "status": "Closed"
      },
      {
+      "source": "rat-inspection",
+      "date": "2025-09-09",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "Health Department inspector found rat activity on the property"
+     },
+     {
+      "source": "rat-inspection",
+      "date": "2025-07-28",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "Health Department inspector found rat activity on the property"
+     },
+     {
+      "source": "311",
+      "date": "2025-07-25",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "311: Rat Sighting",
+      "status": "Closed"
+     },
+     {
+      "source": "rat-inspection",
+      "date": "2025-05-20",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "Health Department inspector found rat activity on the property"
+     },
+     {
+      "source": "rat-inspection",
+      "date": "2025-04-09",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "Health Department inspector found rat activity on the property"
+     },
+     {
       "source": "bedbugs",
       "date": "2024-12-06",
       "kinds": [
        "bedbugs"
       ],
       "text": "Landlord reported bedbugs in 1 of 25 apartments that year"
+     },
+     {
+      "source": "311",
+      "date": "2024-07-01",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "311: Condition Attracting Rodents",
+      "status": "Closed"
      },
      {
       "source": "hpd-complaint",
@@ -19962,10 +20012,7 @@
       "status": "Closed"
      }
     ],
-    "errors": {
-     "311": "HTTP 503 {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}",
-     "rat-inspection": "HTTP 503 {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
-    },
+    "errors": {},
     "hpdBuildingId": "12709"
    }
   },
