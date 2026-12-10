@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T11:44:47.308Z",
+ "updatedAt": "2026-12-10T03:23:30.957Z",
  "listings": [
   {
    "id": "5196324",
@@ -20032,8 +20032,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
     "records": [
      {
       "source": "hpd-complaint",
@@ -20074,9 +20074,7 @@
       "status": "Closed"
      }
     ],
-    "errors": {
-     "311": "The operation was aborted due to timeout"
-    },
+    "errors": {},
     "hpdBuildingId": "32002"
    }
   },
@@ -20648,9 +20646,18 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
     "records": [
+     {
+      "source": "hpd-violation",
+      "date": "2026-04-29",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Open"
+     },
      {
       "source": "hpd-complaint",
       "date": "2025-01-06",
@@ -20670,11 +20677,28 @@
       "text": "Roaches",
       "apartment": "2B",
       "status": "Closed"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2023-03-15",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2022-02-15",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
      }
     ],
-    "errors": {
-     "hpd-violation": "HTTP 503 {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
-    }
+    "errors": {},
+    "hpdBuildingId": "2200"
    }
   },
   "333 e 34 st": {
@@ -21253,12 +21277,10 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
     "records": [],
-    "errors": {
-     "rat-inspection": "fetch failed"
-    }
+    "errors": {}
    }
   },
   "223 sullivan st": {
@@ -21277,12 +21299,57 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
-    "records": [],
-    "errors": {
-     "hpd-violation": "HTTP 503 {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
-    }
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
+    "records": [
+     {
+      "source": "hpd-violation",
+      "date": "2026-04-29",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Open"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2025-06-04",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Open"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2024-04-01",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Open"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2023-03-15",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Open"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2022-02-16",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Open"
+     }
+    ],
+    "errors": {},
+    "hpdBuildingId": "28561"
    }
   },
   "324 e 34 st": {
@@ -21301,8 +21368,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
     "records": [
      {
       "source": "hpd-complaint",
@@ -21315,9 +21382,7 @@
       "status": "Closed"
      }
     ],
-    "errors": {
-     "311": "HTTP 503 {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
-    }
+    "errors": {}
    }
   },
   "20 exchange pl 419---20x": {
@@ -21486,9 +21551,17 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
     "records": [
+     {
+      "source": "rat-inspection",
+      "date": "2025-03-05",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "Health Department inspector found rat activity on the property"
+     },
      {
       "source": "311",
       "date": "2023-11-14",
@@ -21507,9 +21580,7 @@
       "text": "Landlord reported bedbugs in 1 of 360 apartments that year"
      }
     ],
-    "errors": {
-     "rat-inspection": "fetch failed"
-    }
+    "errors": {}
    }
   },
   "211 e 14 st": {
@@ -21579,8 +21650,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
     "records": [
      {
       "source": "hpd-violation",
@@ -21620,9 +21691,7 @@
       "status": "Closed"
      }
     ],
-    "errors": {
-     "rat-inspection": "The operation was aborted due to timeout"
-    },
+    "errors": {},
     "hpdBuildingId": "13721"
    }
   },
@@ -21642,8 +21711,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
     "records": [
      {
       "source": "hpd-violation",
@@ -21655,9 +21724,7 @@
       "status": "Closed"
      }
     ],
-    "errors": {
-     "rat-inspection": "fetch failed"
-    },
+    "errors": {},
     "hpdBuildingId": "13762"
    }
   },
@@ -21681,8 +21748,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T18:50:55.842Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-10T03:23:30.957Z",
+    "since": "2021-12-10",
     "records": [
      {
       "source": "rat-inspection",
@@ -21735,12 +21802,30 @@
       "text": "Health Department inspector found rat activity on the property"
      },
      {
+      "source": "311",
+      "date": "2026-03-13",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "311: Condition Attracting Rodents",
+      "status": "Closed"
+     },
+     {
       "source": "rat-inspection",
       "date": "2025-08-20",
       "kinds": [
        "rodents"
       ],
       "text": "Health Department inspector found rat activity on the property"
+     },
+     {
+      "source": "311",
+      "date": "2025-08-13",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "311: Rat Sighting",
+      "status": "Closed"
      },
      {
       "source": "hpd-violation",
@@ -21767,6 +21852,33 @@
        "bedbugs"
       ],
       "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
+     },
+     {
+      "source": "311",
+      "date": "2025-05-22",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "311: Rat Sighting",
+      "status": "Closed"
+     },
+     {
+      "source": "311",
+      "date": "2025-04-06",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "311: Condition Attracting Rodents",
+      "status": "Closed"
+     },
+     {
+      "source": "311",
+      "date": "2024-10-18",
+      "kinds": [
+       "rodents"
+      ],
+      "text": "311: Rat Sighting",
       "status": "Closed"
      },
      {
@@ -21915,10 +22027,8 @@
       "status": "Closed"
      }
     ],
-    "errors": {
-     "311": "HTTP 503 {\"message\":\"Service unavailable\",\"errorCode\":\"service-unavailable\",\"data\":{}}"
-    },
-    "hpdBuildingId": "804766"
+    "errors": {},
+    "hpdBuildingId": "804765"
    }
   },
   "888 main st": {
