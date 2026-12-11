@@ -2163,6 +2163,11 @@
     "source": "nominatim",
     "checked": "2026-10-21"
   },
+  "hidden-grounds-chai-and-coffee-house--new-york-ny": {
+    "name": "Hidden Grounds Chai & Coffee House",
+    "city": "New York, NY",
+    "address": "36 3rd Avenue, Manhattan, NY 10003"
+  },
   "home-coffee-roasters--san-francisco-ca": {
     "name": "Home Coffee Roasters",
     "city": "San Francisco, CA",
