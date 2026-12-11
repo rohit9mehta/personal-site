@@ -2166,7 +2166,20 @@
   "hidden-grounds-chai-and-coffee-house--new-york-ny": {
     "name": "Hidden Grounds Chai & Coffee House",
     "city": "New York, NY",
-    "address": "36 3rd Avenue, Manhattan, NY 10003"
+    "address": "36 3rd Avenue, Manhattan, NY 10003",
+    "lat": 40.7304731,
+    "lng": -73.9894757,
+    "precision": "address",
+    "street": "36 3rd Avenue",
+    "postcode": "10003",
+    "neighborhood": "East Village",
+    "locality": "New York",
+    "region": "New York",
+    "country": "United States",
+    "countryCode": "us",
+    "osm": "node/2547155234",
+    "source": "nominatim",
+    "checked": "2026-12-11"
   },
   "home-coffee-roasters--san-francisco-ca": {
     "name": "Home Coffee Roasters",
