@@ -1974,6 +1974,11 @@
     "source": "nominatim",
     "checked": "2026-10-21"
   },
+  "gold-coffee--new-york-ny": {
+    "name": "Gold Coffee",
+    "city": "New York, NY",
+    "address": "491 3rd Avenue, Manhattan, NY 10016"
+  },
   "goldies-coffee--berkeley-ca": {
     "name": "Goldie’s Coffee",
     "city": "Berkeley, CA",
