@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T09:48:17.789Z",
+ "updatedAt": "2026-12-13T04:43:19.007Z",
  "listings": [
   {
    "id": "5196324",
@@ -17003,8 +17003,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [],
     "errors": {}
    }
@@ -17094,8 +17094,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [],
     "errors": {}
    }
@@ -17591,8 +17591,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-violation",
@@ -17693,8 +17693,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-violation",
@@ -17867,8 +17867,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-violation",
@@ -17910,8 +17910,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "311",
@@ -18209,8 +18209,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-complaint",
@@ -18252,8 +18252,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [],
     "errors": {}
    }
@@ -18274,8 +18274,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "311",
@@ -18306,8 +18306,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-complaint",
@@ -18386,8 +18386,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-violation",
@@ -18477,8 +18477,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-complaint",
@@ -18805,8 +18805,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-violation",
@@ -18838,8 +18838,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "rat-inspection",
@@ -18958,8 +18958,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-violation",
@@ -18991,8 +18991,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [],
     "errors": {}
    }
@@ -19013,8 +19013,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-complaint",
@@ -19088,8 +19088,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "311",
@@ -19394,8 +19394,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-violation",
@@ -19427,8 +19427,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "rat-inspection",
@@ -19485,8 +19485,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "311",
@@ -19517,8 +19517,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-complaint",
@@ -27188,8 +27188,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-11T15:27:17.935Z",
-    "since": "2021-12-11",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "bedbugs",
@@ -27227,9 +27227,7 @@
       "status": "Closed"
      }
     ],
-    "errors": {
-     "rat-inspection": "fetch failed"
-    },
+    "errors": {},
     "hpdBuildingId": "37"
    }
   },
@@ -27249,8 +27247,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-05T20:43:24.311Z",
-    "since": "2021-12-05",
+    "checkedAt": "2026-12-13T04:43:19.007Z",
+    "since": "2021-12-13",
     "records": [
      {
       "source": "hpd-complaint",
