@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T14:35:31.771Z",
+ "updatedAt": "2026-12-15T14:13:03.376Z",
  "listings": [
   {
    "id": "5196324",
@@ -19823,8 +19823,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T02:22:27.813Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-15T14:13:03.376Z",
+    "since": "2021-12-15",
     "records": [],
     "errors": {}
    }
@@ -20352,8 +20352,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T02:22:27.813Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-15T14:13:03.376Z",
+    "since": "2021-12-15",
     "records": [
      {
       "source": "bedbugs",
@@ -20391,8 +20391,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-08T02:22:27.813Z",
-    "since": "2021-12-08",
+    "checkedAt": "2026-12-15T14:13:03.376Z",
+    "since": "2021-12-15",
     "records": [
      {
       "source": "hpd-complaint",
