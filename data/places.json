@@ -2026,6 +2026,11 @@
     "source": "nominatim",
     "checked": "2026-10-21"
   },
+  "google-cafe-9th-ave--new-york-ny": {
+    "name": "Google Cafe (9th Ave)",
+    "city": "New York, NY",
+    "address": "76 9th Avenue, Manhattan, NY 10011"
+  },
   "google-sf--san-francisco-ca": {
     "name": "Google SF",
     "city": "San Francisco, CA",
