@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T08:43:47.770Z",
+ "updatedAt": "2026-12-16T21:15:55.509Z",
  "listings": [
   {
    "id": "5196324",
@@ -17206,8 +17206,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [],
     "errors": {}
    }
@@ -20200,8 +20200,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-violation",
@@ -20228,26 +20228,6 @@
        "bedbugs"
       ],
       "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
-      "status": "Closed"
-     },
-     {
-      "source": "hpd-complaint",
-      "date": "2021-12-12",
-      "kinds": [
-       "roaches"
-      ],
-      "text": "Roaches",
-      "apartment": "4D",
-      "status": "Closed"
-     },
-     {
-      "source": "hpd-complaint",
-      "date": "2021-12-12",
-      "kinds": [
-       "rodents"
-      ],
-      "text": "Mice",
-      "apartment": "4D",
       "status": "Closed"
      }
     ],
@@ -20525,8 +20505,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-violation",
@@ -20594,8 +20574,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-violation",
@@ -20829,8 +20809,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-complaint",
@@ -21030,8 +21010,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "311",
@@ -21183,8 +21163,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [],
     "errors": {}
    }
@@ -22047,8 +22027,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-complaint",
@@ -22402,8 +22382,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-violation",
@@ -22584,8 +22564,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-complaint",
@@ -22900,8 +22880,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-violation",
@@ -23037,8 +23017,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-violation",
@@ -23064,9 +23044,9 @@
       "source": "hpd-violation",
       "date": "2025-07-02",
       "kinds": [
-       "roaches"
+       "rodents"
       ],
-      "text": "Hmc adm code: § 27-2017.4 abate the infestation consisting of roaches in the entire apartment",
+      "text": "Hmc adm code: § 27-2017.4 abate the infestation consisting of mice in the entire apartment",
       "apartment": "2B",
       "status": "Closed"
      },
@@ -23074,9 +23054,9 @@
       "source": "hpd-violation",
       "date": "2025-07-02",
       "kinds": [
-       "rodents"
+       "roaches"
       ],
-      "text": "Hmc adm code: § 27-2017.4 abate the infestation consisting of mice in the entire apartment",
+      "text": "Hmc adm code: § 27-2017.4 abate the infestation consisting of roaches in the entire apartment",
       "apartment": "2B",
       "status": "Closed"
      },
@@ -23144,8 +23124,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "hpd-complaint",
@@ -23244,8 +23224,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "rat-inspection",
@@ -23334,8 +23314,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [],
     "errors": {}
    }
@@ -23356,8 +23336,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-09T11:44:47.308Z",
-    "since": "2021-12-09",
+    "checkedAt": "2026-12-16T21:15:55.509Z",
+    "since": "2021-12-16",
     "records": [
      {
       "source": "rat-inspection",
