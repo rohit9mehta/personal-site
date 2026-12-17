@@ -1454,6 +1454,11 @@
     "source": "nominatim",
     "checked": "2026-10-21"
   },
+  "current-coffee--new-york-ny": {
+    "name": "Current Coffee",
+    "city": "New York, NY",
+    "address": "217 East 29th Street, Manhattan, NY 10016"
+  },
   "damask-rose-cafe--oakland-ca": {
     "name": "Damask Rose Cafe",
     "city": "Oakland, CA",
