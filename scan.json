@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T05:39:34.779Z",
+ "updatedAt": "2026-12-18T13:04:42.374Z",
  "listings": [
   {
    "id": "5196324",
@@ -20614,8 +20614,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-17T06:13:21.977Z",
-    "since": "2021-12-17",
+    "checkedAt": "2026-12-18T13:04:42.374Z",
+    "since": "2021-12-18",
     "records": [
      {
       "source": "hpd-violation",
@@ -20665,9 +20665,7 @@
       "status": "Closed"
      }
     ],
-    "errors": {
-     "311": "The operation was aborted due to timeout"
-    },
+    "errors": {},
     "hpdBuildingId": "2200"
    }
   },
