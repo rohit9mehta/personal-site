@@ -1679,7 +1679,19 @@
   "endless-quest-roasters--corte-madera-ca": {
     "name": "Endless Quest Roasters",
     "city": "Corte Madera, CA",
-    "address": "47 Tamal Vista Boulevard"
+    "address": "47 Tamal Vista Boulevard",
+    "lat": 37.9334461,
+    "lng": -122.5177633,
+    "precision": "exact",
+    "street": "47 Tamal Vista Boulevard",
+    "postcode": "94925",
+    "locality": "Corte Madera",
+    "region": "California",
+    "country": "United States",
+    "countryCode": "us",
+    "osm": "node/13944136701",
+    "source": "nominatim",
+    "checked": "2026-12-20"
   },
   "eon-coffee--hayward-ca": {
     "name": "Eon Coffee",
