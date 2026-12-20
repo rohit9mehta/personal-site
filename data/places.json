@@ -1676,6 +1676,11 @@
     "source": "nominatim",
     "checked": "2026-10-21"
   },
+  "endless-quest-roasters--corte-madera-ca": {
+    "name": "Endless Quest Roasters",
+    "city": "Corte Madera, CA",
+    "address": "47 Tamal Vista Boulevard"
+  },
   "eon-coffee--hayward-ca": {
     "name": "Eon Coffee",
     "city": "Hayward, CA",
