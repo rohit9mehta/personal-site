@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T21:48:12.380Z",
+ "updatedAt": "2026-12-21T05:56:35.971Z",
  "listings": [
   {
    "id": "5196324",
@@ -17066,8 +17066,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "bedbugs",
@@ -17593,8 +17593,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "hpd-violation",
@@ -17930,9 +17930,19 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
+     {
+      "source": "hpd-violation",
+      "date": "2026-12-16",
+      "kinds": [
+       "roaches"
+      ],
+      "text": "Hmc adm code: § 27-2017.4 abate the infestation consisting of roaches in the entire apartment",
+      "apartment": "711",
+      "status": "Open"
+     },
      {
       "source": "hpd-complaint",
       "date": "2026-12-07",
@@ -17941,7 +17951,7 @@
       ],
       "text": "Roaches",
       "apartment": "711",
-      "status": "Open"
+      "status": "Closed"
      },
      {
       "source": "hpd-violation",
@@ -18582,9 +18592,17 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
+     {
+      "source": "bedbugs",
+      "date": "2026-12-09",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "Landlord reported bedbugs in 1 of 30 apartments that year"
+     },
      {
       "source": "rat-inspection",
       "date": "2026-11-02",
@@ -18656,8 +18674,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "hpd-violation",
@@ -18715,8 +18733,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "rat-inspection",
@@ -19093,8 +19111,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "rat-inspection",
@@ -19151,8 +19169,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "311",
@@ -19183,8 +19201,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [],
     "errors": {}
    }
@@ -19204,8 +19222,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "hpd-complaint",
@@ -19701,8 +19719,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "bedbugs",
@@ -19788,8 +19806,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "rat-inspection",
@@ -19819,8 +19837,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-13T21:58:52.371Z",
-    "since": "2021-12-13",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "hpd-complaint",
@@ -27172,8 +27190,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-20T05:22:57.910Z",
-    "since": "2021-12-20",
+    "checkedAt": "2026-12-21T05:56:35.971Z",
+    "since": "2021-12-21",
     "records": [
      {
       "source": "hpd-complaint",
@@ -27184,11 +27202,19 @@
       "text": "Roaches",
       "apartment": "3FE",
       "status": "Closed"
+     },
+     {
+      "source": "hpd-violation",
+      "date": "2023-03-15",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "(a) § hmc:file annual bedbug report in accordance with hpd rule as described on the back of this notice of violation or as described on hpd\u001as website, www.nyc.gov\\hpd, search bed bugs.",
+      "status": "Closed"
      }
     ],
-    "errors": {
-     "hpd-violation": "fetch failed"
-    }
+    "errors": {},
+    "hpdBuildingId": "14602"
    }
   },
   "321 e 48 st": {
