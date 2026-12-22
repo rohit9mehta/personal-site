@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T00:51:36.522Z",
+ "updatedAt": "2026-12-22T14:25:01.723Z",
  "listings": [
   {
    "id": "5196324",
@@ -19784,8 +19784,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-15T14:13:03.376Z",
-    "since": "2021-12-15",
+    "checkedAt": "2026-12-22T14:25:01.723Z",
+    "since": "2021-12-22",
     "records": [],
     "errors": {}
    }
@@ -20293,8 +20293,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-15T14:13:03.376Z",
-    "since": "2021-12-15",
+    "checkedAt": "2026-12-22T14:25:01.723Z",
+    "since": "2021-12-22",
     "records": [
      {
       "source": "bedbugs",
@@ -20332,9 +20332,17 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-15T14:13:03.376Z",
-    "since": "2021-12-15",
+    "checkedAt": "2026-12-22T14:25:01.723Z",
+    "since": "2021-12-22",
     "records": [
+     {
+      "source": "bedbugs",
+      "date": "2026-12-08",
+      "kinds": [
+       "bedbugs"
+      ],
+      "text": "Landlord reported bedbugs in 1 of 938 apartments that year"
+     },
      {
       "source": "hpd-complaint",
       "date": "2023-04-30",
