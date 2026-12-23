@@ -2148,6 +2148,11 @@
     "source": "photon",
     "checked": "2026-10-21"
   },
+  "grey-squirrel-manor--windsor-ca": {
+    "name": "Grey Squirrel Manor",
+    "city": "Windsor, CA",
+    "address": "630 McClelland Drive"
+  },
   "ground-support-cafe--new-york-ny": {
     "name": "Ground Support Cafe",
     "city": "New York, NY",
