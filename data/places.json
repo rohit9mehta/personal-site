@@ -2151,7 +2151,19 @@
   "grey-squirrel-manor--windsor-ca": {
     "name": "Grey Squirrel Manor",
     "city": "Windsor, CA",
-    "address": "630 McClelland Drive"
+    "address": "630 McClelland Drive",
+    "lat": 38.5481681,
+    "lng": -122.8143887,
+    "precision": "exact",
+    "street": "630 McClelland Drive",
+    "postcode": "95492",
+    "locality": "Windsor",
+    "region": "California",
+    "country": "United States",
+    "countryCode": "us",
+    "osm": "node/14134124801",
+    "source": "nominatim",
+    "checked": "2026-12-23"
   },
   "ground-support-cafe--new-york-ny": {
     "name": "Ground Support Cafe",
