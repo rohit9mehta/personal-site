@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T23:18:28.258Z",
+ "updatedAt": "2026-12-24T06:27:08.989Z",
  "listings": [
   {
    "id": "5196324",
@@ -21226,8 +21226,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-17T06:13:21.977Z",
-    "since": "2021-12-17",
+    "checkedAt": "2026-12-24T06:27:08.989Z",
+    "since": "2021-12-24",
     "records": [],
     "errors": {}
    }
@@ -21248,8 +21248,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-17T06:13:21.977Z",
-    "since": "2021-12-17",
+    "checkedAt": "2026-12-24T06:27:08.989Z",
+    "since": "2021-12-24",
     "records": [
      {
       "source": "hpd-violation",
@@ -21317,8 +21317,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-17T06:13:21.977Z",
-    "since": "2021-12-17",
+    "checkedAt": "2026-12-24T06:27:08.989Z",
+    "since": "2021-12-24",
     "records": [
      {
       "source": "hpd-complaint",
@@ -21500,8 +21500,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-17T06:13:21.977Z",
-    "since": "2021-12-17",
+    "checkedAt": "2026-12-24T06:27:08.989Z",
+    "since": "2021-12-24",
     "records": [
      {
       "source": "rat-inspection",
@@ -21599,8 +21599,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-17T06:13:21.977Z",
-    "since": "2021-12-17",
+    "checkedAt": "2026-12-24T06:27:08.989Z",
+    "since": "2021-12-24",
     "records": [
      {
       "source": "hpd-violation",
@@ -21660,8 +21660,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-17T06:13:21.977Z",
-    "since": "2021-12-17",
+    "checkedAt": "2026-12-24T06:27:08.989Z",
+    "since": "2021-12-24",
     "records": [
      {
       "source": "hpd-violation",
@@ -21697,8 +21697,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-17T06:13:21.977Z",
-    "since": "2021-12-17",
+    "checkedAt": "2026-12-24T06:27:08.989Z",
+    "since": "2021-12-24",
     "records": [
      {
       "source": "rat-inspection",
@@ -21977,7 +21977,7 @@
      }
     ],
     "errors": {},
-    "hpdBuildingId": "804765"
+    "hpdBuildingId": "804766"
    }
   },
   "888 main st": {
