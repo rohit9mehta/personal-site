@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T22:09:01.307Z",
+ "updatedAt": "2026-12-27T06:07:05.254Z",
  "listings": [
   {
    "id": "5196324",
@@ -17044,8 +17044,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-20T05:22:57.910Z",
-    "since": "2021-12-20",
+    "checkedAt": "2026-12-27T06:07:05.254Z",
+    "since": "2021-12-27",
     "records": [],
     "errors": {}
    }
@@ -27139,8 +27139,8 @@
     "source": "geosearch"
    },
    "records": {
-    "checkedAt": "2026-12-20T05:22:57.910Z",
-    "since": "2021-12-20",
+    "checkedAt": "2026-12-27T06:07:05.254Z",
+    "since": "2021-12-27",
     "records": [
      {
       "source": "bedbugs",
